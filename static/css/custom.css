@@ -1,0 +1,35 @@
+.boobooboo {
+  top: attr(data-voff %, 0%);
+  left: -50%;
+  position: fixed;
+  width: attr(data-size %, 300px);
+  height: attr(data-size %, 300px);
+  animation-name: anim_crawl_left, anim_spin;
+  animation-duration: attr(data-animdur s, 1s);
+  animation-timing-function: ease-in-out, linear;
+  /*animation-delay: attr(data-aoff s, 1s);*/
+}
+
+@keyframes anim_spin{
+  from{
+    opacity: 1;
+    rotate: attr(data-rstart deg, 0deg);
+  }
+  to{
+    rotate: attr(data-rend deg, 180deg);
+  }
+}
+
+@keyframes anim_crawl_left{
+  0%{
+    left: attr(data-tstart %, 50%);
+    opacity: 1;
+  }
+  60%{
+    opacity: 80%;
+  }
+  100%{
+    left: attr(data-tend %, 25%);
+    opacity: 0;
+  }
+}
